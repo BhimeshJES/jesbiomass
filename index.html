@@ -53,16 +53,18 @@ nav a.l.cta{background:var(--cu);color:#fff;margin-left:6px}
 .b1{background:var(--cu);color:#fff}.b1:hover{background:#8f5221}.b2{border-color:rgba(255,255,255,.55);color:#fff}.b2:hover{background:rgba(255,255,255,.1)}
 .b3{background:var(--t);color:#fff;border-color:#4a4e4b}.b3:hover{background:#3a3d3b}.wa{background:#1f9d55;color:#fff}.wa:hover{background:#18814a}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
-.eyebrow{display:inline-block;font:700 12px Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--cua);margin-bottom:14px}.eyebrow.d{color:var(--cu)}.hero .eyebrow{color:var(--cua)}
-.hero{background:var(--g);color:#fff;padding:64px 0 56px}
-.hero h1{font-size:clamp(32px,5vw,58px);max-width:860px}
-.hero .sub{font:600 clamp(17px,2vw,22px) Sora;color:#d8dcd9;margin:14px 0 26px;letter-spacing:0}
-.pledge{background:var(--ch);color:#fff;border:1px solid rgba(255,255,255,.12);border-left:6px solid var(--cua);border-radius:var(--r);padding:24px 26px;max-width:860px}
-.pledge b{display:block;font:800 clamp(18px,2.6vw,28px) Sora;line-height:1.25;letter-spacing:-.01em}
-.pledge span{display:block;margin-top:10px;color:#d8e2db;font-size:clamp(16px,1.8vw,19px)}
-.pledge em{display:block;font:700 11px Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--cua);font-style:normal;margin-bottom:8px}
-.hero .cta-row{margin:26px 0 34px}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:22px;max-width:860px}
+.eyebrow{display:inline-block;font:700 12px Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--cua);margin-bottom:14px}.eyebrow.d{color:var(--cu)}.hero .eyebrow{color:var(--cua);margin-bottom:8px}
+.hero{background:var(--g);color:#fff;padding:32px 0 28px}
+.hero h1{font-size:clamp(24px,3.75vw,44px);max-width:860px;line-height:1.12}
+.hero .sub{font:600 clamp(17px,2vw,22px) Sora;color:#d8dcd9;margin:8px 0 16px;letter-spacing:0}
+.pledge{background:#0f3d2a;color:#fff;border:2px solid var(--cua);border-radius:var(--r);padding:18px 24px 20px;max-width:860px;box-shadow:0 0 0 5px rgba(224,162,106,.18)}
+.pledge em{display:inline-block;font:800 12px Manrope;letter-spacing:.2em;text-transform:uppercase;font-style:normal;background:var(--cua);color:#111312;padding:5px 12px;border-radius:99px;margin-bottom:12px}
+.pledge b{display:grid;gap:4px;font:800 clamp(18px,3vw,30px) Sora;line-height:1.2;letter-spacing:-.01em}
+.pledge b span{display:flex;gap:10px;align-items:baseline}
+.pledge b span::before{content:"✓";color:var(--cua)}
+.pledge p{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.22);color:#e3efe7;font-size:clamp(15px,1.7vw,18px)}
+.hero .cta-row{margin:18px 0 18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;max-width:860px}
 .facts div{padding-right:14px}.facts b{display:block;font:800 26px Sora;color:var(--cua)}.facts span{font-size:14px;color:#cfd4d0}
 section.s{padding:76px 0}.alt{background:var(--bg2)}
 .h{max-width:720px;margin-bottom:34px}.h h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:10px}.h p{color:var(--mut)}
@@ -108,7 +110,7 @@ footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:v
 @media(max-width:1000px){.g4{grid-template-columns:1fr 1fr}nav a.l{padding:8px 8px;font-size:13px}}
 @media(max-width:860px){.burger{display:block}
 nav ul{position:absolute;top:66px;left:0;right:0;background:var(--g);flex-direction:column;align-items:stretch;padding:8px 16px 16px;display:none}nav ul.open{display:flex}nav a.l{font-size:16px;padding:12px 10px}nav a.l.cta{margin:6px 0 0;text-align:center}
-.g2,.g3,.g4,footer .grid{grid-template-columns:1fr}section.s{padding:56px 0}.hero{padding:44px 0 44px}.facts{grid-template-columns:1fr 1fr 1fr}.facts b{font-size:20px}.ph.tall{min-height:280px}.aware{padding:24px 20px}body{font-size:16.5px}}
+.g2,.g3,.g4,footer .grid{grid-template-columns:1fr}section.s{padding:56px 0}.hero{padding:24px 0 24px}.facts{grid-template-columns:1fr 1fr 1fr}.facts b{font-size:20px}.ph.tall{min-height:280px}.aware{padding:24px 20px}body{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.rv{opacity:1}}
 </style>
 </head>
@@ -126,7 +128,7 @@ nav ul{position:absolute;top:66px;left:0;right:0;background:var(--g);flex-direct
 <span class="eyebrow">Biomass Briquette Manufacturer · Nagarkurnool, Telangana</span>
 <h1>POWERING INDUSTRIES WITH SUSTAINABLE BIOMASS ENERGY</h1>
 <p class="sub">Reliable Biomass Briquette Manufacturer &amp; Supplier</p>
-<div class="pledge"><em>Our Promise</em><b>NO UNAUTHORIZED ADULTERATION. NO HIDDEN MIXING. COMPLETE TRANSPARENCY.</b><span>Your boiler deserves genuine biomass fuel. Not a cheaper compromise.</span></div>
+<div class="pledge"><em>OUR PROMISE</em><b><span>NO UNAUTHORIZED ADULTERATION.</span><span>NO HIDDEN MIXING.</span><span>COMPLETE TRANSPARENCY.</span></b><p>Your boiler deserves genuine biomass fuel. Not a cheaper compromise.</p></div>
 <div class="cta-row"><a class="btn b1" href="#promise">Read Our Promise</a><a class="btn wa" href="https://wa.me/916304831025?text=Hello%20Jahnavi%20Energy%20Solutions%2C%20I%20would%20like%20to%20enquire%20about%20biomass%20briquettes." target="_blank" rel="noopener">💬 Enquire on WhatsApp</a><a class="btn b2" href="tel:+916304831025">📞 Call Now</a></div>
 <div class="facts"><div><b>20 MT</b><span>per day capacity</span></div><div><b>1.5 Acres</b><span>factory area</span></div><div><b>2</b><span>disclosed product types</span></div></div>
 </div></section>
